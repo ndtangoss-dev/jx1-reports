@@ -1,3 +1,3 @@
-Sonnet A: hoạt động cuối 08:38:39 (10782 phút trước); commit cuối 12:00; mức TREO (<10 SONG / 10-30 IM / >30 TREO). Cập nhật 20:21:30
-Sonnet B: hoạt động cuối 17:12:32 (11708 phút trước); commit cuối 11:59; mức TREO
-RAM: trống 13.1/47.9 GB (27%). Top 5 bộ nhớ: Memory Compression 14.87 GB; Unity 3.87 GB; java 1.41 GB; chrome 1.09 GB; Unity 0.85 GB
+Sonnet A: hoạt động cuối 08:38:39 (10788 phút trước); commit cuối 12:00; mức TREO (<10 SONG / 10-30 IM / >30 TREO). Cập nhật 20:27:30
+Sonnet B: hoạt động cuối 17:12:32 (11714 phút trước); commit cuối 11:59; mức TREO
+RAM: trống 12.8/47.9 GB (27%). Top 5 bộ nhớ: Memory Compression 14.86 GB; Unity 3.88 GB; java 1.53 GB; chrome 1.11 GB; Unity 0.90 GB
